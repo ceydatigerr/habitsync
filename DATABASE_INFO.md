@@ -1,6 +1,6 @@
 # HabitSync - Veritabanı Yapısı ve Kurulum
 
-## ✅ Tamamlanan İşlemler
+## Tamamlanan İşlemler
 
 ### 1. **Veritabanı Sistemi: Hive NoSQL**
 
@@ -79,12 +79,12 @@ enum HabitUnit {
 
 ### 6. **Performans İyileştirmeleri**
 
-✅ TypeAdapter kullanımı → Daha hızlı serialization
-✅ Merkezi veritabanı yönetimi → Kolay bakım
-✅ Otomatik kaydetme → Veri kaybı riski yok
-✅ Async işlemler → UI donması yok
+TypeAdapter kullanımı → Daha hızlı serialization
+ Merkezi veritabanı yönetimi → Kolay bakım
+ Otomatik kaydetme → Veri kaybı riski yok
+ Async işlemler → UI donması yok
 
-## 🚀 Kullanım
+## Kullanım
 
 ### İlk Kurulum Yapıldı:
 
@@ -99,21 +99,21 @@ flutter pub run build_runner build --delete-conflicting-outputs
 flutter run
 ```
 
-## 📊 Veritabanı Özellikleri
+## Veritabanı Özellikleri
 
 - **Otomatik Başlatma**: main.dart içinde `DatabaseHelper.init()`
 - **Kalıcı Veri**: Uygulama kapatılsa bile veriler korunur
 - **Tip Güvenliği**: Hive TypeAdapter ile compile-time tip kontrolü
 - **Platform Desteği**: Android, iOS, Web, Desktop - hepsinde çalışır
 
-## 🔧 Veritabanı Konumu
+##  Veritabanı Konumu
 
 - **Android**: `/data/data/<package_name>/files`
 - **iOS**: `<App Documents>/`
 - **macOS/Linux/Windows**: Application support dizini
 - **Web**: IndexedDB
 
-## ✨ Yeni Özellikler
+## Yeni Özellikler
 
 1. **Kullanıcı Profili Kalıcılığı**
 
